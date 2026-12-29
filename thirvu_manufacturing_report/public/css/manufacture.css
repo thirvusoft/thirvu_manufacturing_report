@@ -1,0 +1,15 @@
+/* Sales Order "Parts & Bill of Material" table (flowcon spares_table.js).
+   Its Item column (2nd) has no width, while the other fixed columns already fill the table's
+   minimum width, so Item collapsed to ~0px and wrapped one letter per line.
+   Give Item a real width and widen the table's minimum width to match. */
+.fc-spares .fc-scroll colgroup col:nth-child(2) { width: 280px; }
+.fc-spares .fc-scroll table { min-width: 1190px; }
+.fc-spares.fc-priced .fc-scroll table { min-width: 1440px; }
+.fc-spares .fc-scroll td .fc-code { word-break: normal; overflow-wrap: anywhere; }
+
+/* Keep the parts table inside the form column: the cards are grid items, which by default grow
+   to their content's minimum width (the wide table) and spill over the form sidebar.
+   Pin them to the available width so the table scrolls sideways inside its own card. */
+.fc-spares { grid-template-columns: minmax(0, 1fr); max-width: 100%; min-width: 0; }
+.fc-spares .fc-card { min-width: 0; max-width: 100%; overflow: hidden; }
+.fc-spares .fc-scroll { max-width: 100%; overflow-x: auto; }

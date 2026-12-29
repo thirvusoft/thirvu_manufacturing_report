@@ -1,9 +1,9 @@
 [project]
-name = "manufacture"
+name = "thirvu_manufacturing_report"
 authors = [
     { name = "thirvusoft", email = "divakarsakthivel@thirvusoft.co.in"}
 ]
-description = "manufacture"
+description = "Thirvu Manufacturing Report"
 requires-python = ">=3.14"
 readme = "README.md"
 dynamic = ["version"]

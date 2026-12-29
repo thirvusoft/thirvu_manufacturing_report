@@ -1,7 +1,7 @@
-app_name = "manufacture"
-app_title = "Manufacture"
+app_name = "thirvu_manufacturing_report"
+app_title = "Thirvu Manufacturing Report"
 app_publisher = "thirvusoft"
-app_description = "manufacture"
+app_description = "Thirvu Manufacturing Report"
 app_email = "divakarsakthivel@thirvusoft.co.in"
 app_license = "mit"
 
@@ -14,10 +14,10 @@ app_license = "mit"
 # add_to_apps_screen = [
 # 	{
 # 		"name": "manufacture",
-# 		"logo": "/assets/manufacture/logo.png",
+# 		"logo": "/assets/thirvu_manufacturing_report/logo.png",
 # 		"title": "Manufacture",
 # 		"route": "/manufacture",
-# 		"has_permission": "manufacture.api.permission.has_app_permission",
+# 		"has_permission": "thirvu_manufacturing_report.api.permission.has_app_permission",
 # 	}
 # ]
 
@@ -34,12 +34,12 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/manufacture/css/manufacture.css"
-# app_include_js = "/assets/manufacture/js/manufacture.js"
+app_include_css = "/assets/thirvu_manufacturing_report/css/manufacture.css?v=2"
+# app_include_js = "/assets/thirvu_manufacturing_report/js/manufacture.js"
 
 # include js, css files in header of web template
-# web_include_css = "/assets/manufacture/css/manufacture.css"
-# web_include_js = "/assets/manufacture/js/manufacture.js"
+# web_include_css = "/assets/thirvu_manufacturing_report/css/manufacture.css"
+# web_include_js = "/assets/thirvu_manufacturing_report/js/manufacture.js"
 
 # include custom scss in every website theme (without file extension ".scss")
 # website_theme_scss = "manufacture/public/scss/website"
@@ -88,60 +88,60 @@ app_license = "mit"
 
 # add methods and filters to jinja environment
 # jinja = {
-# 	"methods": "manufacture.utils.jinja_methods",
-# 	"filters": "manufacture.utils.jinja_filters"
+# 	"methods": "thirvu_manufacturing_report.utils.jinja_methods",
+# 	"filters": "thirvu_manufacturing_report.utils.jinja_filters"
 # }
 
 # Installation
 # ------------
 
-# before_install = "manufacture.install.before_install"
-# after_install = "manufacture.install.after_install"
+# before_install = "thirvu_manufacturing_report.install.before_install"
+# after_install = "thirvu_manufacturing_report.install.after_install"
 
 # Uninstallation
 # ------------
 
-# before_uninstall = "manufacture.uninstall.before_uninstall"
-# after_uninstall = "manufacture.uninstall.after_uninstall"
+# before_uninstall = "thirvu_manufacturing_report.uninstall.before_uninstall"
+# after_uninstall = "thirvu_manufacturing_report.uninstall.after_uninstall"
 
 # Integration Setup
 # ------------------
 # To set up dependencies/integrations with other apps
 # Name of the app being installed is passed as an argument
 
-# before_app_install = "manufacture.utils.before_app_install"
-# after_app_install = "manufacture.utils.after_app_install"
+# before_app_install = "thirvu_manufacturing_report.utils.before_app_install"
+# after_app_install = "thirvu_manufacturing_report.utils.after_app_install"
 
 # Integration Cleanup
 # -------------------
 # To clean up dependencies/integrations with other apps
 # Name of the app being uninstalled is passed as an argument
 
-# before_app_uninstall = "manufacture.utils.before_app_uninstall"
-# after_app_uninstall = "manufacture.utils.after_app_uninstall"
+# before_app_uninstall = "thirvu_manufacturing_report.utils.before_app_uninstall"
+# after_app_uninstall = "thirvu_manufacturing_report.utils.after_app_uninstall"
 
 # Build
 # ------------------
 # To hook into the build process
 
-# after_build = "manufacture.build.after_build"
+# after_build = "thirvu_manufacturing_report.build.after_build"
 
 # To hook into the build process of other apps
 # The list of apps being built is passed as an argument
 
-# after_app_build = "manufacture.build.after_app_build"
+# after_app_build = "thirvu_manufacturing_report.build.after_app_build"
 
 # Desk Notifications
 # ------------------
 # See frappe.core.notifications.get_notification_config
 
-# notification_config = "manufacture.notifications.get_notification_config"
+# notification_config = "thirvu_manufacturing_report.notifications.get_notification_config"
 
 # Awesome Bar
 # -----------
 # Extra search results: list of dicts with label, description, route, index.
 # route: ["List", "ToDo"], "/desk/docs/some/page", or "https://example.com"
-# awesomebar_search = ["manufacture.search.awesomebar_results"]
+# awesomebar_search = ["thirvu_manufacturing_report.search.awesomebar_results"]
 
 # Permissions
 # -----------
@@ -172,47 +172,47 @@ app_license = "mit"
 
 # scheduler_events = {
 # 	"all": [
-# 		"manufacture.tasks.all"
+# 		"thirvu_manufacturing_report.tasks.all"
 # 	],
 # 	"daily": [
-# 		"manufacture.tasks.daily"
+# 		"thirvu_manufacturing_report.tasks.daily"
 # 	],
 # 	"hourly": [
-# 		"manufacture.tasks.hourly"
+# 		"thirvu_manufacturing_report.tasks.hourly"
 # 	],
 # 	"weekly": [
-# 		"manufacture.tasks.weekly"
+# 		"thirvu_manufacturing_report.tasks.weekly"
 # 	],
 # 	"monthly": [
-# 		"manufacture.tasks.monthly"
+# 		"thirvu_manufacturing_report.tasks.monthly"
 # 	],
 # }
 
 # Testing
 # -------
 
-# before_tests = "manufacture.install.before_tests"
+# before_tests = "thirvu_manufacturing_report.install.before_tests"
 
 # Extend DocType Class
 # ------------------------------
 #
 # Specify custom mixins to extend the standard doctype controller.
 # extend_doctype_class = {
-# 	"Task": "manufacture.custom.task.CustomTaskMixin"
+# 	"Task": "thirvu_manufacturing_report.custom.task.CustomTaskMixin"
 # }
 
 # Overriding Methods
 # ------------------------------
 #
 # override_whitelisted_methods = {
-# 	"frappe.desk.doctype.event.event.get_events": "manufacture.event.get_events"
+# 	"frappe.desk.doctype.event.event.get_events": "thirvu_manufacturing_report.event.get_events"
 # }
 #
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
 # along with any modifications made in other Frappe apps
 # override_doctype_dashboards = {
-# 	"Task": "manufacture.task.get_dashboard_data"
+# 	"Task": "thirvu_manufacturing_report.task.get_dashboard_data"
 # }
 
 # exempt linked doctypes from being automatically cancelled
@@ -226,13 +226,13 @@ app_license = "mit"
 
 # Request Events
 # ----------------
-# before_request = ["manufacture.utils.before_request"]
-# after_request = ["manufacture.utils.after_request"]
+# before_request = ["thirvu_manufacturing_report.utils.before_request"]
+# after_request = ["thirvu_manufacturing_report.utils.after_request"]
 
 # Job Events
 # ----------
-# before_job = ["manufacture.utils.before_job"]
-# after_job = ["manufacture.utils.after_job"]
+# before_job = ["thirvu_manufacturing_report.utils.before_job"]
+# after_job = ["thirvu_manufacturing_report.utils.after_job"]
 
 # User Data Protection
 # --------------------
@@ -262,10 +262,10 @@ app_license = "mit"
 # --------------------------------
 
 # auth_hooks = [
-# 	"manufacture.auth.validate"
+# 	"thirvu_manufacturing_report.auth.validate"
 # ]
 
-# on_social_login = "manufacture.auth.on_social_login"
+# on_social_login = "thirvu_manufacturing_report.auth.on_social_login"
 
 # Automatically update python controller files with type annotations for this app.
 # export_python_type_annotations = True
